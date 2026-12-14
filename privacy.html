@@ -42,7 +42,7 @@
 <p>Your notes are stored on your device (and in your own iCloud if you use sync, see section 6). Content is only sent to our AI provider, OpenAI, when you use a feature that needs it, and only the content that feature needs. OpenAI processes it on our behalf as a data processor. Our servers pass the content on and return the result; they do not store it.</p>
 <ul>
 <li><strong>Handwriting, photos, formulas and pictures.</strong> When you convert handwriting to text, read a photo, turn handwritten maths into a formula, or generate or restyle a picture, the picture of your writing or drawing is sent.</li>
-<li><strong>Dictation and translation.</strong> When you dictate, use live translation or translate a note, the audio or text is sent.</li>
+<li><strong>Dictation and translation.</strong> When you dictate, use live translation or translate a note, the audio or text is sent. For some languages (for example live interpretation into Swedish or Finnish) and for notes you dictate to Siri, speech is recognised by Apple's built-in speech recognition on your device, under Apple's privacy terms, and only the resulting text is sent to OpenAI when translation is needed.</li>
 <li><strong>Meeting recordings.</strong> When you record a meeting, the audio is sent in short pieces (under a minute each) to be transcribed and translated, and the transcript is sent when you ask for a summary. The audio is not kept; the transcript and summary are saved in the note on your device. Please tell the people in a meeting that you are recording it, and get their consent where the law requires it.</li>
 <li><strong>Questions to your notes.</strong> When you ask a question about your notes, the question and the text of the notes the app finds relevant (or, for a small notebook, all note text) are sent so that the answer can be written from them.</li>
 <li><strong>Flashcards and quizzes.</strong> When you make flashcards or a quiz, the text of that note, and a picture of its handwriting if it has any, is sent.</li>
@@ -61,31 +61,51 @@
 </ul>
 
 <h2>6. iCloud sync</h2>
-<p>In the iPad, iPhone and Mac app you can keep your notes in sync between your devices with iCloud (on by default; you can turn it off under Account). Your notes are then stored in your own private iCloud database at Apple, under your Apple Account and Apple's privacy terms. They are not sent to our servers, and we cannot read them. To remove synced notes, delete them in the app, or remove the app's data under iCloud settings on your device. The website does not sync and keeps notes in your browser.</p>
+<p>In the iPad, iPhone and Mac app you can keep your notes in sync between your devices with iCloud (on by default; you can turn it off under Account). Your notes are then stored in your own private iCloud database at Apple, under your Apple Account and Apple's privacy terms. They are not sent to our servers (except a snapshot you choose to share as a link, see section 7), and we cannot read them. To remove synced notes, delete them in the app, or remove the app's data under iCloud settings on your device. The website does not sync and keeps notes in your browser.</p>
 
-<h2>7. Who we share data with</h2>
+<h2>7. Share links</h2>
+<p>You can share a note as a read-only link. This is the only feature that stores note content on our server, and only when you choose to create a link.</p>
+<ul>
+<li><strong>What is stored.</strong> A picture of each page of the note, its title and, if you choose, its typed text and translation. The editable note itself is never uploaded.</li>
+<li><strong>Who can see it.</strong> Anyone who has the link can view the snapshot in a browser without signing in. Links are long random addresses, and the shared pages ask search engines not to index them. Only share a link with people you want to see the note.</li>
+<li><strong>How long.</strong> You choose 1, 7 or 30 days (at most 30). After that the link stops working and the snapshot is deleted from our server. You can delete it sooner with <em>Stop sharing</em>; deleting the note or your account also deletes its links.</li>
+</ul>
+<p>Sharing as PDF or picture is done on your device and sends nothing to our server.</p>
+
+<h2>8. Reminders and Calendar</h2>
+<p>After a meeting you can send its action items to Apple Reminders or Calendar. The app asks for access only when you first use this, and you can withdraw it at any time in your device settings.</p>
+<ul>
+<li><strong>Calendar.</strong> The app only adds the events you choose. On iOS 17 and later it asks for add-only access and cannot read your calendar. On iOS 16, where add-only access does not exist, it still only adds events and does not read existing ones.</li>
+<li><strong>Reminders.</strong> The app adds the reminders you choose and checks whether those reminders have been completed, so it can tick them off in the meeting notes. It does not read or change other reminders.</li>
+<li>Events and reminders are created on your device in Apple's apps. They are not sent to our server or to OpenAI.</li>
+</ul>
+
+<h2>9. Siri, Shortcuts and widgets</h2>
+<p>You can start a note from Siri, the Shortcuts app, the Home Screen or Lock Screen widget, or the app icon. When you dictate a note to Siri, Apple processes the speech under its own privacy terms and the text is saved as a note on your device. Widgets and shortcuts only open the app; they do not show note content.</p>
+
+<h2>10. Who we share data with</h2>
 <p>We use these service providers (processors), bound by data processing agreements:</p>
 <ul>
 <li>OpenAI (AI processing)</li>
-<li>Render (server hosting and database)</li>
+<li>Render (server hosting and database, including share link snapshots)</li>
 <li>Apple (Sign in with Apple, App Store purchases; iCloud sync stores notes in your own iCloud account)</li>
 </ul>
 <p>Some providers are located in the United States. Transfers outside the EU/EEA are protected by the EU&ndash;US Data Privacy Framework or the European Commission's standard contractual clauses.</p>
 
-<h2>8. How long we keep data</h2>
-<p>We keep your account data for as long as you have an account. Notes, meeting transcripts and imported files are kept on your device, and in your iCloud if you sync, until you delete them. When you delete your account, your data is deleted from our systems within 30 days, except where we must keep records by law (for example accounting). Logs are kept for at most 90 days.</p>
+<h2>11. How long we keep data</h2>
+<p>We keep your account data for as long as you have an account. Notes, meeting transcripts and imported files are kept on your device, and in your iCloud if you sync, until you delete them. Share link snapshots are kept on our server only until the link expires (at most 30 days) or you stop sharing. When you delete your account, your data is deleted from our systems within 30 days, except where we must keep records by law (for example accounting). Logs are kept for at most 90 days.</p>
 
-<h2>9. Your rights</h2>
+<h2>12. Your rights</h2>
 <p>You have the right to access, correct, delete or export your personal data, to restrict or object to processing, and to withdraw consent where processing is based on consent. Email <a href="mailto:martin@creaviholding.com">martin@creaviholding.com</a> to use your rights. You can delete your account directly in the app.</p>
 <p>You may also complain to the Swedish Authority for Privacy Protection (Integritetsskyddsmyndigheten, <a href="https://www.imy.se">imy.se</a>).</p>
 
-<h2>10. Children</h2>
+<h2>13. Children</h2>
 <p>ScribbleNote is not directed at children under 13, and we do not knowingly collect their personal data.</p>
 
-<h2>11. This website</h2>
+<h2>14. This website</h2>
 <p>This website does not use cookies, analytics or tracking. Our hosting provider may log IP addresses for security purposes.</p>
 
-<h2>12. Changes</h2>
+<h2>15. Changes</h2>
 <p>We will post any changes to this policy on this page and update the date above. For significant changes we will notify you in the app.</p>
 </div></main>
 <footer><div class="wrap">
